@@ -101,3 +101,28 @@ Save, and then exit nano.
 Now reboot again.
 
 `sudo reboot now`
+
+
+***
+
+# Touch Screen Fixing
+
+`cd /usr/share/X11/xorg.conf.d/`
+
+`ls`
+
+`sudo nano 40-libinput.conf`
+
+Now navigate down to a piece of code that looks like this
+
+![](https://i.imgur.com/p4JlJ2d.png)
+
+And change it to look like this 
+
+![](https://i.imgur.com/086PaHG.png)
+
+Use this code though
+
+`Option "TransformationMatrix" "0 -1 1 1 0 0 0 0 1"`
+
+
