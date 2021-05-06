@@ -33,3 +33,71 @@ Log into your OctoPi from CMD
 `sudo ./adafruit-pitft.sh`
 
 Reboot when prompted 
+
+***
+# Now the extra code to to get the 3.5" to display correctly on OctoScreen
+
+`sudo nano /boot/config.txt`
+
+Change the hdmi_cvt line - Should be located at the very bottom
+
+`hdmi_cvt=800 533 60 6 0 0 0`
+
+Reboot
+
+`sudo reboot now`
+
+`sudo apt-get install libgtk-3-0 xserver-xorg xinit x11-xserver-utils`
+
+Reboot again
+
+`sudo apt-get install git build-essential xorg-dev xutils-dev x11proto-dri2-dev`
+
+Reboot again
+
+`sudo apt-get install libltdl-dev libtool automake libdrm-dev`
+
+Reboot again
+
+`git clone https://github.com/ssvb/xf86-video-fbturbo.git`
+
+`cd xf86-video-fbturbo`
+
+`autoreconf -vi`
+
+`./configure --prefix=/usr`
+
+`make`
+
+`sudo make install`
+
+`sudo cp xorg.conf /etc/X11/xorg.conf`
+
+Reboot
+
+***
+Now to install OctoScreen *Code is valid as of May 6th, 2021 - May change over time*
+
+`wget https://github.com/Z-Bolt/OctoScreen/releases/download/v2.7.3/octoscreen_2.7.3_armhf.deb`
+
+`sudo dpkg -i octoscreen_2.7.3_armhf.deb`
+
+***
+
+# Adjusting the resolutions
+
+`sudo nano /etc/octoscreen/config`
+
+Change
+
+`OCTOSCREEN_RESOLUTION=`
+
+to
+
+`OCTOSCREEN_RESOLUTION=800x533`
+
+Save, and then exit nano.
+
+Now reboot again.
+
+`sudo reboot now`
