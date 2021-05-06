@@ -125,4 +125,8 @@ Use this code though
 
 `Option "TransformationMatrix" "0 -1 1 1 0 0 0 0 1"`
 
+now reboot
+
+`sudo reboot`
+
 
