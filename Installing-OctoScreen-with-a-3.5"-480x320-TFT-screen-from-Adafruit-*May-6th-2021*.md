@@ -17,7 +17,7 @@ Watch this [Tutorial](https://youtu.be/1RuasPvZhx0) from Howchoo to get your Oct
 
 ***
 
-## Updating Raspberry Pi
+# Updating Raspberry Pi
 
 Log into your OctoPi from CMD
 
@@ -50,21 +50,23 @@ Change the hdmi_cvt line - Should be located at the very bottom
 
 `hdmi_cvt=800 533 60 6 0 0 0`
 
-Reboot
+Save, and then exit nano. How you save is (Ctrl+X, Y-Key, Enter-Key) This will ask you to save before existing and you say Yes for saving. Enter to finalize it and leave. 
+
+Reboot then log back in
 
 `sudo reboot now`
 
 `sudo apt-get install libgtk-3-0 xserver-xorg xinit x11-xserver-utils`
 
-Reboot again
+Reboot again then log back in
 
 `sudo apt-get install git build-essential xorg-dev xutils-dev x11proto-dri2-dev`
 
-Reboot again
+Reboot again then log back in
 
 `sudo apt-get install libltdl-dev libtool automake libdrm-dev`
 
-Reboot again
+Reboot again then log back in
 
 `git clone https://github.com/ssvb/xf86-video-fbturbo.git`
 
@@ -83,7 +85,7 @@ Reboot again
 Reboot
 
 ***
-Now to install OctoScreen *Code is valid as of May 6th, 2021 - May change over time*
+# Now to install OctoScreen Code is valid as of May 6th, 2021 - May change over time
 
 `wget https://github.com/Z-Bolt/OctoScreen/releases/download/v2.7.3/octoscreen_2.7.3_armhf.deb`
 
@@ -91,7 +93,7 @@ Now to install OctoScreen *Code is valid as of May 6th, 2021 - May change over t
 
 ***
 
-## Adjusting the resolutions
+# Adjusting the resolutions
 
 `sudo nano /etc/octoscreen/config`
 
@@ -103,11 +105,11 @@ to
 
 `OCTOSCREEN_RESOLUTION=800x533`
 
-Save, and then exit nano.
-
-Now reboot again.
+Save, and then exit nano. How you save is (Ctrl+X, Y-Key, Enter-Key) This will ask you to save before existing and you say Yes for saving. Enter to finalize it and leave. 
 
 `sudo reboot now`
+
+Now reboot again.
 
 
 ***
@@ -137,7 +139,7 @@ now reboot
 `sudo reboot`
 
 ***
-## To prevent any errors from not booting up command
+# To prevent any errors from not booting up command
 
 `sudo nano /etc/rc.local`
 
