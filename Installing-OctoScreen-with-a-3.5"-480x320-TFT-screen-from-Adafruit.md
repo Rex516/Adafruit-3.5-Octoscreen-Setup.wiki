@@ -84,7 +84,7 @@ Now to install OctoScreen *Code is valid as of May 6th, 2021 - May change over t
 
 ***
 
-# Adjusting the resolutions
+## Adjusting the resolutions
 
 `sudo nano /etc/octoscreen/config`
 
@@ -129,4 +129,16 @@ now reboot
 
 `sudo reboot`
 
+***
+## To prevent any errors from not booting up command
+
+`sudo nano /etc/rc.local`
+
+Scroll all the way down
+
+Above exit 0 add in a line of code then save and exit
+
+`systemct1 start octoscreen`
+
+![](https://i.gyazo.com/5772299bbbe0c8a1e84e871b5567ab77.png)
 
