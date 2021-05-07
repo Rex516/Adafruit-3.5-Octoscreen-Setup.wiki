@@ -39,7 +39,15 @@ Log into your OctoPi from CMD
 
 `sudo ./adafruit-pitft.sh`
 
-Reboot when prompted 
+- Press **Option 4** for (PiTFT 3.5")
+
+- Press **Option 3** for (270 degrees Landscape)
+
+- When asked for console to appear on the PiTFT display say "**n**"
+
+- When asked for the HDMI display to mirror to the PiTFT display say "**y**"
+
+- Reboot when prompted 
 
 ***
 # Now the extra code to to get the 3.5" to display correctly on OctoScreen
@@ -52,21 +60,21 @@ Change the hdmi_cvt line - Should be located at the very bottom
 
 Save, and then exit nano. How you save is (Ctrl+X, Y-Key, Enter-Key) This will ask you to save before existing and you say Yes for saving. Enter to finalize it and leave. 
 
-Reboot then log back in
+Reboot again then reconnect to pi
 
 `sudo reboot now`
 
 `sudo apt-get install libgtk-3-0 xserver-xorg xinit x11-xserver-utils`
 
-Reboot again then log back in
+Reboot again then reconnect to pi
 
 `sudo apt-get install git build-essential xorg-dev xutils-dev x11proto-dri2-dev`
 
-Reboot again then log back in
+Reboot again then reconnect to pi
 
 `sudo apt-get install libltdl-dev libtool automake libdrm-dev`
 
-Reboot again then log back in
+Reboot again then reconnect to pi
 
 `git clone https://github.com/ssvb/xf86-video-fbturbo.git`
 
@@ -150,4 +158,6 @@ Above exit 0 add in a line of code then save and exit
 `systemct1 start octoscreen`
 
 ![](https://i.gyazo.com/5772299bbbe0c8a1e84e871b5567ab77.png)
+
+Save, and then exit nano. How you save is (Ctrl+X, Y-Key, Enter-Key) This will ask you to save before existing and you say Yes for saving. Enter to finalize it and leave. 
 
