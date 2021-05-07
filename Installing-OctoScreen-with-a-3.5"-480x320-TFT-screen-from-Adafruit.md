@@ -1,11 +1,19 @@
-Reference material I used for all the codes: [Howchoo](https://howchoo.com/octoprint/3d-printer-octoprint-touchscreen#configure-the-touchscreen) and [Z-Bolt Github](https://github.com/Z-Bolt/OctoScreen/wiki/Installing-OctoScreen-with-a-3.5%22-480x320-TFT-screen) and [Chris Riley Video for OctoScreen](https://youtu.be/OJ59hXSyBoI)
+**Reference material I used for all the codes**
 
-The screen I'm using: [PiTFT Plus 480x320 3.5" Screen By Adafruit](https://www.amazon.com/dp/B017PDWNKE?psc=1&ref=ppx_yo2_dt_b_product_details)
+[Howchoo](https://howchoo.com/octoprint/3d-printer-octoprint-touchscreen#configure-the-touchscreen) for Adafruit 3.5" Touchscreen Drivers/Updating Raspberry Pi
+
+[Z-Bolt Github](https://github.com/Z-Bolt/OctoScreen/wiki/Installing-OctoScreen-with-a-3.5%22-480x320-TFT-screen) for extra code in getting the 3.5" 
+Touchscreen successfully working with Octoscreen
+
+[Chris Riley Video](https://youtu.be/OJ59hXSyBoI) for touch rotation and preventing errors when booting up raspberry with Octoscreen
+
+The touchscreen I'm using: [PiTFT Plus 480x320 3.5" Screen By Adafruit](https://www.amazon.com/dp/B017PDWNKE?psc=1&ref=ppx_yo2_dt_b_product_details)
 and a [Raspberry Pi 4](https://www.amazon.com/dp/B07TC2BK1X?psc=1&ref=ppx_yo2_dt_b_product_details) 
 
 
-### **This tutorial assumes you have a OctoPi installed with it being fully updated**
-### -Nothing more, Nothing Less 
+This tutorial assumes you have a OctoPi installed with it being fully updated and working with your 3D Printer
+
+Watch this [Tutorial](https://youtu.be/1RuasPvZhx0) from Howchoo to get your OctoPi setup -Kind of outdated but works the same way-
 
 ***
 
